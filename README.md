@@ -31,3 +31,27 @@ git commit -m "aktualizacja pliku README.md"
 
 git push
 
+
+
+Zadanie 2:
+
+
+git branch BZ
+git checkout BZ
+
+git add .
+git commit -m "dodano date i imieInazwisko"
+
+git push
+
+git push --set-upstream origin BZ
+
+
+
+git checkout main
+
+git add README.md
+git commit -m "aktualizacja pliku README.md"
+
+git push
+
