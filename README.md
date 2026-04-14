@@ -1,6 +1,8 @@
-# Zadanie 1: kolosBart-omiejZab-otny
+# kolosBart-omiejZab-otny
 
 
+
+### Zadanie 1:
 
 
 
